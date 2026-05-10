@@ -3,7 +3,7 @@
 * [Partigon](Home)
   * [Including Partigon in project](Including-Partigon-in-project)
   * [Adding to plugins folder](Adding-to-plugins-folder)
-* [Showcase](showcase.md)
+* [Showcase](Showcase)
 
 ## Creating Particles
 
