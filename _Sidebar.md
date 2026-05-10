@@ -7,7 +7,7 @@
 
 ## Creating Particles
 
-* [PartigonParticle](creating-particles/partigonparticle.md)
+* [PartigonParticle](PartigonParticle)
 * [SingularParticle](creating-particles/singularparticle.md)
 * [MultiParticle](creating-particles/multiparticle.md)
 * [PartigonLocation](creating-particles/partigonlocation.md)
