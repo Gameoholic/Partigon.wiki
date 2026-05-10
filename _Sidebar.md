@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Partigon](/)
+* [Partigon]()
   * [Including Partigon in project](Including-Partigon-in-project)
   * [Adding to plugins folder](Adding-to-plugins-folder)
 * [Showcase](showcase.md)
