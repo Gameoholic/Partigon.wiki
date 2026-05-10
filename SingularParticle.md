@@ -31,7 +31,6 @@ Note that classes in this library are **mutable**, meaning you cannot pass an En
 
 An example of a SingularParticle:
 
-{% code overflow="wrap" %}
 ```kotlin
 singularParticle {
     particleType = Particle.FLAME
