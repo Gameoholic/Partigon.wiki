@@ -1,29 +1,29 @@
 # Table of contents
 
 * [Partigon](README.md)
-  * [Including Partigon in project](partigon/including-partigon-in-project.md)
-  * [Adding to plugins folder](partigon/adding-to-plugins-folder.md)
+  * [Including Partigon in project](Including-Partigon-in-project)
+  * [Adding to plugins folder](Adding-to-plugins-folder)
 * [Showcase](showcase.md)
 
 ## Creating Particles
 
 * [PartigonParticle](PartigonParticle)
-* [SingularParticle](creating-particles/singularparticle.md)
-* [MultiParticle](creating-particles/multiparticle.md)
-* [PartigonLocation](creating-particles/partigonlocation.md)
+* [SingularParticle](SingularParticle)
+* [MultiParticle](MultiParticle)
+* [PartigonLocation](PartigonLocation)
 
 ## Envelopes
 
-* [Envelopes](envelopes/envelopes/README.md)
-  * [ConstantEnvelope](envelopes/envelopes/constantenvelope.md)
-  * [LinearEnvelope](envelopes/envelopes/linearenvelope.md)
-  * [TrigonometricEnvelope](envelopes/envelopes/trigonometricenvelope.md)
-  * [BasicEnvelope](envelopes/envelopes/basicenvelope.md)
-* [Loops](envelopes/envelopes/loops.md)
-* [Envelope Groups](envelopes/envelope-groups-todo.md)
-* [Envelope Wrappers](envelopes/envelope-wrappers-todo.md)
-* [Rotation Options](envelopes/rotation-options.md)
+* [Envelopes](Envelopes)
+  * [ConstantEnvelope](ConstantEnvelope)
+  * [LinearEnvelope](LinearEnvelope)
+  * [TrigonometricEnvelope](TrigonometricEnvelope)
+  * [BasicEnvelope](BasicEnvelope)
+* [Loops](Loops)
+* [Envelope Groups](Envelope Groups)
+* [Envelope Wrappers](Envelope Wrappers)
+* [Rotation Options](Rotation Options)
 
 ***
 
-* [Tutorial](tutorial.md)
+* [Tutorial](Tutorial)
