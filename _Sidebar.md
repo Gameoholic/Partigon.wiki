@@ -20,9 +20,9 @@
   * [TrigonometricEnvelope](TrigonometricEnvelope)
   * [BasicEnvelope](BasicEnvelope)
 * [Loops](Loops)
-* [Envelope Groups](Envelope Groups)
-* [Envelope Wrappers](Envelope Wrappers)
-* [Rotation Options](Rotation Options)
+* [Envelope Groups](EnvelopeGroups)
+* [Envelope Wrappers](EnvelopeWrappers)
+* [Rotation Options](RotationOptions)
 
 ***
 
