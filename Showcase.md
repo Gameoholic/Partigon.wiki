@@ -1,6 +1,6 @@
 # Showcase
 
-[![Showcase](https://img.youtube.com/vi/4IcR-GMAF70/maxresdefault.jpg)](https://www.youtube.com/watch?v=4IcR-GMAF70)
+[https://www.youtube.com/watch?v=4IcR-GMAF70](https://www.youtube.com/watch?v=4IcR-GMAF70)
 
 Plugins that use Partigon:
 
