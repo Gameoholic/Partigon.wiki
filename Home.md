@@ -1,11 +1,11 @@
 
 # Partigon
 
-To add Partigon to your project, see [Including Partigon in project](partigon/including-partigon-in-project.md) and [Adding to plugins folder](partigon/adding-to-plugins-folder.md).
+To add Partigon to your project, see [Including Partigon in project](Including-Partigon-in-project) and [Adding to plugins folder](Adding-to-plugins-folder).
 
-To see what is possible with the library, see [Showcase](showcase.md).
+To see what is possible with the library, see [Showcase](Showcase).
 
-To get started, see [Creating Particles](broken-reference). An example plugin is provided in [Tutorial](tutorial.md).
+To get started, see [Creating Particles](PartigonParticle). An example plugin is provided in [Tutorial](Tutorial).
 
 _Note: It is recommended to use Kotlin with Partigon, as it was made specifically for usage with Kotlin. Java support might come in the future, if there's demand for it._
 
